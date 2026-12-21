@@ -1,0 +1,323 @@
+id,sumber,tanggal,tanggal_perkiraan,dalam_5_tahun,rating_keseluruhan,label3,label_biner,label_biner_alt,ada_teks,teks,jenis_kelamin,usia,tujuan_perjalanan,skor_checkin,skor_kebersihan,skor_ruang_tunggu,skor_petugas,skor_ketepatan_waktu,skor_bagasi,sebut_kebersihan,sebut_toilet,sebut_ruang_tunggu_kenyamanan,sebut_merokok,sebut_checkin_boarding,sebut_keamanan_pemeriksaan,sebut_bagasi,sebut_informasi_petunjuk,sebut_petugas_keramahan,sebut_transportasi_taksi_pungli,sebut_parkir,sebut_makanan_harga,sebut_charger_wifi,sebut_ketepatan_waktu_delay,sebut_fasilitas_umum
+M001,Google Maps,2026-12-09,False,True,5,Puas,Puas,Puas,True,MANTAP... KERENN...,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M002,Google Maps,2026-12-08,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M003,Google Maps,2026-12-08,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M004,Google Maps,2026-12-07,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M005,Google Maps,2026-12-06,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M006,Google Maps,2026-12-05,False,True,1,Tidak Puas,Tidak Puas,Belum Puas,True,"Cek in todayy👎🏻👎🏻👎🏻👎🏻 syokkk Petugasnya lama (btw sllu cek online ya tpi knp hari ini tidak bisa😏) Urus satu org hampir 10 menit berdiri depan konter, dann yaapp hampir ketinggalan pesawat sudah lastcall boardingg.",,,,,,,,,,0,0,0,0,1,0,0,0,1,0,0,0,0,1,0
+M007,Google Maps,2026-12-05,False,True,1,Tidak Puas,Tidak Puas,Belum Puas,True,susahnya checkin online offlinepun lama pelayanannya,,,,,,,,,,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0
+M008,Google Maps,2026-12-05,False,True,1,Tidak Puas,Tidak Puas,Belum Puas,True,"Public Space tp full asap rokok lobby terminal nya. Mulai dr driver, penumpang, penunggu. Low law enforcement. Really uncomfortable to sit around waiting family.",,,,,,,,,,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0
+M009,Google Maps,2026-12-03,False,True,5,Puas,Puas,Puas,True,Bandaranya bersih.,,,,,,,,,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M010,Google Maps,2026-12-03,False,True,4,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M011,Google Maps,2026-12-02,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M012,Google Maps,2026-12-02,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M013,Google Maps,2026-11-30,False,True,2,Tidak Puas,Tidak Puas,Belum Puas,True,Bandara masih kecil dan sepi,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M014,Google Maps,2026-11-29,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M015,Google Maps,2026-11-28,False,True,1,Tidak Puas,Tidak Puas,Belum Puas,True,pelayanan bandara terbutuk,,,,,,,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+M016,Google Maps,2026-11-26,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M017,Google Maps,2026-11-25,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M018,Google Maps,2026-11-24,False,True,4,Puas,Puas,Puas,True,"Kedepan semoga Grab atau Maxim bisa hadir disini, lebih bagus lagi dan diperluas",,,,,,,,,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+M019,Google Maps,2026-11-23,False,True,4,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M020,Google Maps,2026-11-23,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M021,Google Maps,2026-11-23,False,True,5,Puas,Puas,Puas,True,Ok,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M022,Google Maps,2026-11-22,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M023,Google Maps,2026-11-21,False,True,5,Puas,Puas,Puas,True,Fasilitas ok,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+M024,Google Maps,2026-11-21,False,True,4,Puas,Puas,Puas,True,زيارتي الثانية لجزيرة سالاوسي,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M025,Google Maps,2026-11-21,False,True,4,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M026,Google Maps,2026-11-18,False,True,5,Puas,Puas,Puas,True,Simple process. Safety baggage.,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M027,Google Maps,2026-11-18,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M028,Google Maps,2026-11-18,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M029,Google Maps,2026-11-18,False,True,1,Tidak Puas,Tidak Puas,Belum Puas,True,"Parah toilet gak ada tissue, juga tdk ada tmp sampah di dlm bilik",,,,,,,,,,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+M030,Google Maps,2026-11-16,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M031,Google Maps,2026-11-14,False,True,5,Puas,Puas,Puas,True,"Bismillah, menginjakan kaki pertama di tanah ini #Kendari",,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M032,Google Maps,2026-11-13,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M033,Google Maps,2026-11-13,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M034,Google Maps,2026-11-12,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M035,Google Maps,2026-11-12,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M036,Google Maps,2026-11-12,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M037,Google Maps,2026-11-11,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M038,Google Maps,2026-11-11,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M039,Google Maps,2026-11-09,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M040,Google Maps,2026-11-09,False,True,5,Puas,Puas,Puas,True,Puas banget di sini tempat nya bersih dan petugas nya ramah ramah bahkan kemarin tgl 8 saya bermalam di bandara ada satu petugas yang baik banget bahkan beliau di luar jam kerja rela balik ke bandara ngasih makanan buat saya Makasih banyak pakkk dan sukses selalu,,,,,,,,,,1,0,0,0,0,0,0,0,1,0,0,1,0,0,0
+M041,Google Maps,2026-11-08,False,True,4,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M042,Google Maps,2026-11-06,False,True,5,Puas,Puas,Puas,True,Semoga bisa berkembang kedepannya,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M043,Google Maps,2026-11-06,False,True,4,Puas,Puas,Puas,True,Hub Transportasi Udara Terbaik di Sulawesi Tenggara. Bandara di tengah kawasan Lanuma Udara ini cukup nyaman dan bisa menyediakan kebutuhan penumpang.,,,,,,,,,,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+M044,Google Maps,2026-11-06,False,True,5,Puas,Puas,Puas,True,Luar biasa,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M045,Google Maps,2026-11-05,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M046,Google Maps,2026-11-05,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M047,Google Maps,2026-11-05,False,True,5,Puas,Puas,Puas,True,bersih.. nyaman,,,,,,,,,,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+M048,Google Maps,2026-11-04,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M049,Google Maps,2026-11-03,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M050,Google Maps,2026-11-03,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M051,Google Maps,2026-11-02,False,True,5,Puas,Puas,Puas,True,"bagus, untuk charger hp masih perlu ditambah",,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+M052,Google Maps,2026-10-30,False,True,5,Puas,Puas,Puas,True,Luar biasa,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M053,Google Maps,2026-10-30,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M054,Google Maps,2026-10-30,False,True,1,Tidak Puas,Tidak Puas,Belum Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M055,Google Maps,2026-10-30,False,True,1,Tidak Puas,Tidak Puas,Belum Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M056,Google Maps,2026-10-30,False,True,1,Tidak Puas,Tidak Puas,Belum Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M057,Google Maps,2026-10-28,False,True,4,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M058,Google Maps,2026-10-28,False,True,5,Puas,Puas,Puas,True,Safe flight,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M059,Google Maps,2026-10-27,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M060,Google Maps,2026-10-26,False,True,4,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M061,Google Maps,2026-10-26,False,True,5,Puas,Puas,Puas,True,Suka bangett,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M062,Google Maps,2026-10-24,False,True,5,Puas,Puas,Puas,True,Cukup ramai,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M063,Google Maps,2026-10-24,False,True,5,Puas,Puas,Puas,True,Bersih nyaman,,,,,,,,,,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+M064,Google Maps,2026-10-23,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M065,Google Maps,2026-10-22,False,True,4,Puas,Puas,Puas,True,"Area dan kondisi Bagus, hanya saja pelayanan penerbangan masih sangat terBatas",,,,,,,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+M066,Google Maps,2026-10-20,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M067,Google Maps,2026-10-20,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M068,Google Maps,2026-10-20,False,True,3,Netral,,Belum Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M069,Google Maps,2026-10-16,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M070,Google Maps,2026-10-15,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M071,Google Maps,2026-10-12,False,True,5,Puas,Puas,Puas,True,Ok,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M072,Google Maps,2026-10-12,False,True,5,Puas,Puas,Puas,True,Mudik 2,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M073,Google Maps,2026-10-08,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M074,Google Maps,2026-10-08,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M075,Google Maps,2026-10-07,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M076,Google Maps,2026-10-07,False,True,5,Puas,Puas,Puas,True,Nice airport,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M077,Google Maps,2026-10-06,False,True,4,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M078,Google Maps,2026-10-04,False,True,2,Tidak Puas,Tidak Puas,Belum Puas,True,"Ada jam malam, jadi kalau perjalanan jauh dengan travel harus benar benar di plannning jauh jauh hari agar sampai waktu di area bandara sudah buka. Kalau nggak ya siap siap jalan kaki aja.",,,,,,,,,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+M079,Google Maps,2026-10-04,False,True,3,Netral,,Belum Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M080,Google Maps,2026-10-03,False,True,1,Tidak Puas,Tidak Puas,Belum Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M081,Google Maps,2026-09-30,False,True,3,Netral,,Belum Puas,True,Bersih,,,,,,,,,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M082,Google Maps,2026-09-29,False,True,1,Tidak Puas,Tidak Puas,Belum Puas,True,begitu keluar disambut teriakan2 sopir .bar bar,,,,,,,,,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+M083,Google Maps,2026-09-29,False,True,1,Tidak Puas,Tidak Puas,Belum Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M084,Google Maps,2026-09-28,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M085,Google Maps,2026-09-27,False,True,4,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M086,Google Maps,2026-09-24,False,True,5,Puas,Puas,Puas,True,Kota yang nyaman dan bersahaja. Pernah ke sini tanggal 24 september 2026. Semoga bisa mampir ke kota ini lagi. Kendari Sulawesi Tenggara.,,,,,,,,,,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+M087,Google Maps,2026-09-22,False,True,5,Puas,Puas,Puas,True,Dr Bandara Soekarno Hatta akarta Ke bandara Haluoleo keberangkatan Pukul 03:20 WIB take off Tiba di sini 07:10 WITA,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M088,Google Maps,2026-09-21,False,True,5,Puas,Puas,Puas,True,Selama disini cukup baik sih pelayanannya,,,,,,,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+M089,Google Maps,2026-09-21,False,True,4,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M090,Google Maps,2026-09-20,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M091,Google Maps,2026-09-20,False,True,4,Puas,Puas,Puas,True,cuku memuaskan hanya pelayanan tolong di upgrade lebih ramah,,,,,,,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+M092,Google Maps,2026-09-20,False,True,4,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M093,Google Maps,2026-09-20,False,True,4,Puas,Puas,Puas,True,Parkiran inap untuk mobil 65ribu motor 25ribu per hari .,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+M094,Google Maps,2026-09-19,False,True,5,Puas,Puas,Puas,True,"Yess, pengen kesana lagi",,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M095,Google Maps,2026-09-18,False,True,1,Tidak Puas,Tidak Puas,Belum Puas,True,"AC hanyalah pajangan! Panas sekali cuyy, banyak orang ini tidak dipedulikan kah kenyamanan penumpang atau pengunjungnya?! Sudah banyak komentar lain kayaknya memang nda dipedulikan, kalah sama bandara Kolaka yang kecil",,,,,,,,,,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+M096,Google Maps,2026-09-17,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M097,Google Maps,2026-09-17,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M098,Google Maps,2026-09-17,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M099,Google Maps,2026-09-16,False,True,5,Puas,Puas,Puas,True,"Salah satu bandara yang berada di lokasi TNI AU dan dikelola oleh Kementerian Perhubungan. Secara fisik bangunan sudah terlihat modern dengan fasilitas standar bandara. Tidak terlalu ramai waktu saya kesana. Utk fasilitas pendukung juga cukup lengkap dan relatif terawat. Utk pegawai yaa standar aja, sipplah.",,,,,,,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1
+M100,Google Maps,2026-09-15,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M101,Google Maps,2026-09-14,False,True,5,Puas,Puas,Puas,True,Masih seperti dulu...,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M102,Google Maps,2026-09-11,False,True,4,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M103,Google Maps,2026-09-11,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M104,Google Maps,2026-09-10,False,True,5,Puas,Puas,Puas,True,Nice,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M105,Google Maps,2026-09-09,False,True,5,Puas,Puas,Puas,True,"makin ditingkatkan lagi , pelayanan kurang bagus terutama pada saat mau boarding pass... waktu masih ada kenp di tahan sampai teman saya ketinggalan pesawat. terjadi bbrp waktu lalu kasian tiketx hangus ,itu di dlsengaja atw gmn yaaa .",,,,,,,,,,0,0,0,0,1,0,0,0,1,0,0,0,0,1,0
+M106,Google Maps,2026-09-09,False,True,1,Tidak Puas,Tidak Puas,Belum Puas,True,Barang saya rusak sepertinya koper di banting menyebabkan kerugian,,,,,,,,,,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+M107,Google Maps,2026-09-09,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M108,Google Maps,2026-09-09,False,True,4,Puas,Puas,Puas,True,Walaupun bandara kecil.. Tapi memuaskan.. Gatemasuk sama gate keluar gak jauh,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M109,Google Maps,2026-09-09,False,True,5,Puas,Puas,Puas,True,"Bandaranya kecil dan terta, bersih utk ukuran kota kecil..",,,,,,,,,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M110,Google Maps,2026-09-06,False,True,1,Tidak Puas,Tidak Puas,Belum Puas,True,"Bandara yang birokrasi transportasinya di pegang sama TNI dan ojol benar2 gaboleh ambil order sama sekali disini, gila emang endonesyah tiap ke bandara daerah pasti ada aja macam2 begini",,,,,,,,,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+M111,Google Maps,2026-09-04,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M112,Google Maps,2026-09-03,False,True,5,Puas,Puas,Puas,True,"Baru kali ini garuda, delay 10 jam",,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+M113,Google Maps,2026-09-02,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M114,Google Maps,2026-08-31,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M115,Google Maps,2026-08-30,False,True,5,Puas,Puas,Puas,True,Foto sendiri itu dari jalan raya putsal mangata,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M116,Google Maps,2026-08-27,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M117,Google Maps,2026-08-27,False,True,5,Puas,Puas,Puas,True,"Go Kendari,",,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M118,Google Maps,2026-08-26,False,True,4,Puas,Puas,Puas,True,mampir dulu,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M119,Google Maps,2026-08-26,False,True,5,Puas,Puas,Puas,True,Cukup ramai karena banyak pekerja tambang dan pekerja asing yang flight nya melalui bandara ini.,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M120,Google Maps,2026-08-26,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M121,Google Maps,2026-08-25,False,True,3,Netral,,Belum Puas,True,Bandara kecil yang cukup rapi.. tapi sayang pengemudi travel nya tidak tertata membuat tidak nyaman,,,,,,,,,,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0
+M122,Google Maps,2026-08-25,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M123,Google Maps,2026-08-25,False,True,3,Netral,,Belum Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M124,Google Maps,2026-08-25,False,True,5,Puas,Puas,Puas,True,Tempat umum yg nyaman,,,,,,,,,,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+M125,Google Maps,2026-08-23,False,True,4,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M126,Google Maps,2026-08-23,False,True,3,Netral,,Belum Puas,True,"Bandaranya kecil, tidak ada akses transum",,,,,,,,,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+M127,Google Maps,2026-08-23,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M128,Google Maps,2026-08-21,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M129,Google Maps,2026-08-18,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M130,Google Maps,2026-08-17,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M131,Google Maps,2026-08-16,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M132,Google Maps,2026-08-16,False,True,4,Puas,Puas,Puas,True,Bandaranya sudah lumayan ada improvement,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M133,Google Maps,2026-08-15,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M134,Google Maps,2026-08-15,False,True,3,Netral,,Belum Puas,True,"Keterangan zone 1, 2, 3, gak berfungsi",,,,,,,,,,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+M135,Google Maps,2026-08-15,False,True,5,Puas,Puas,Puas,True,Aku pernah berkunjung dan pelayanan nya bagus dan menurut aku cukup bagus dikasih bintang 5,,,,,,,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+M136,Google Maps,2026-08-14,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M137,Google Maps,2026-08-14,False,True,5,Puas,Puas,Puas,True,Bagus,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M138,Google Maps,2026-08-10,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M139,Google Maps,2026-08-09,False,True,5,Puas,Puas,Puas,True,"Cukup ada peningkatan dari tahun"" sebelumnya dari segi kebersihan,dan pelayanan.",,,,,,,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+M140,Google Maps,2026-08-08,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M141,Google Maps,2026-08-07,False,True,1,Tidak Puas,Tidak Puas,Belum Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M142,Google Maps,2026-08-03,False,True,4,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M143,Google Maps,2026-08-02,False,True,5,Puas,Puas,Puas,True,Pertama kali menginjak tatanah Kendari pomala sulteng ( ptkkmjkt),,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M144,Google Maps,2026-08-02,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M145,Google Maps,2026-07-30,False,True,3,Netral,,Belum Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M146,Google Maps,2026-07-29,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M147,Google Maps,2026-07-28,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M148,Google Maps,2026-07-28,False,True,3,Netral,,Belum Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M149,Google Maps,2026-07-28,False,True,5,Puas,Puas,Puas,True,"bandara yg nyaman....disini tdk bisa pakai taksi online, wajib gunakan taksi lokal bandara :)",,,,,,,,,,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0
+M150,Google Maps,2026-07-28,False,True,5,Puas,Puas,Puas,True,"BANDARA YG RAMAH, CMA SPT BYSA HARGA2 D BANDARA MAHAL",,,,,,,,,,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0
+M151,Google Maps,2026-07-26,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M152,Google Maps,2026-07-25,False,True,4,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M153,Google Maps,2026-07-24,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M154,Google Maps,2026-07-23,False,True,4,Puas,Puas,Puas,True,lumayan,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M155,Google Maps,2026-07-23,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M156,Google Maps,2026-07-23,False,True,4,Puas,Puas,Puas,True,Bandara yang ada di sulawesi tenggara cukup nyaman dan bersih pasilitas mungkin perlu ditingkatkan lagi,,,,,,,,,,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+M157,Google Maps,2026-07-21,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M158,Google Maps,2026-07-21,False,True,5,Puas,Puas,Puas,True,"Bandar udara Haluoleo terletak 45 km sebelah barat daya kota kendari, lumayan jauh sih kalau menurut saya..ternyata masih punya foto 12 tahun yg lalu tahun 2014..dari Kendari menuju Makassar menggunakan maskapai Wings Air model ATR",,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M159,Google Maps,2026-07-21,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M160,Google Maps,2026-07-20,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M161,Google Maps,2026-07-19,False,True,5,Puas,Puas,Puas,True,Semakin Bagus,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M162,Google Maps,2026-07-19,False,True,1,Tidak Puas,Tidak Puas,Belum Puas,True,"karyawannya suka melakukan pemungutan liar pada pendatang, sangat buruk",,,,,,,,,,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+M163,Google Maps,2026-07-16,False,True,4,Puas,Puas,Puas,True,"Kursi di ruang tunggu gate 1 sudah goyang - goyang. Kayaknya hampir patah. Baru juga mau duduk, tiba - tiba kek mau jebol gitu.",,,,,,,,,,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+M164,Google Maps,2026-07-16,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M165,Google Maps,2026-07-16,False,True,3,Netral,,Belum Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M166,Google Maps,2026-07-16,False,True,5,Puas,Puas,Puas,True,Bandara yang cantik,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M167,Google Maps,2026-07-15,False,True,2,Tidak Puas,Tidak Puas,Belum Puas,True,"Bandara yang paling tidak recomen untuk kedatangan malam (kedatangan akhir) .banyak sekali calo calo yg menawarkan jasa supir yg menembak harga lumayan. Dan adik saya memesan taksi online tidak boleh. Dari kedatangan menuju alfamart depan itu bisa dibilang jauh.adanya transportasi online mengurangi tindakan yg tidak diinginkan. Mungkin otoritas bandara harus lebih mengkaji ulang untuk kenyamanan konsumen. Adanya booth Grab&Gojek sepertinya tidak menjadikan nilai yg buruk. Contoh lombok,bali,Surabaya,makassar.",,,,,,,,,,0,0,1,0,0,0,0,0,0,1,0,1,0,0,0
+M168,Google Maps,2026-07-14,False,True,5,Puas,Puas,Puas,True,"Sangat indah dan bersih, baru pertama kali mendarat langsung jatuh cinta ☺",,,,,,,,,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M169,Google Maps,2026-07-14,False,True,5,Puas,Puas,Puas,True,"keren .... toiletnya bersih , pegawainya ramah bangedddd (nama petugas dihapus)",,,,,,,,,,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0
+M170,Google Maps,2026-07-13,False,True,4,Puas,Puas,Puas,True,Lumayannn,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M171,Google Maps,2026-07-12,False,True,1,Tidak Puas,Tidak Puas,Belum Puas,True,"Tidak disediakan kursi, sehingga para penjemput harus duduk melantai/berdiri dan hilangnya nilai estetika (keindahan), lalu lantainya kotor, ada puntung rokok.",,,,,,,,,,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0
+M172,Google Maps,2026-07-11,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M173,Google Maps,2026-07-11,False,True,5,Puas,Puas,Puas,True,Keren,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M174,Google Maps,2026-07-08,False,True,4,Puas,Puas,Puas,True,Relatif sepi.,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M175,Google Maps,2026-07-08,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M176,Google Maps,2026-07-08,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M177,Google Maps,2026-07-08,False,True,1,Tidak Puas,Tidak Puas,Belum Puas,True,"SAYA SANGAT TERGANGGU SAMA TAKSI BANDARA, KARENA, SAYA TIDAK MAU MEMAKAI JASA MEREKA TAPI TETAP MEMAKSA DAN SAYA BERJALAN KAKI KETIKA SAYA MEMESAN DRIVER MAXIM LALU TIBA TIBA DATANG SEORANG SUPIR YANG MENAWARKAN SAYA JASA TAKSI BANDARA, LALU IA MENGAMBIL HANDPHONE DRIVER MAXIM YANG SAYA PESAN TADI LALU DI AJAK MASUK DI DALAM, DI AREA BANDARA LALU DI INTIMIDASI,DI PUNGLI HINGGA DRIVER MAXIM TADI MENGELUH KARENA UANG YANG IA DAPATI DI AMBIL SAMA DRIVER TAKSI BANDARA TADI SAYA SANGAT TIDAK SUKA ATAS PERLAKUAN PERLAKUAN DARI DRIVER""TAKSI BANDARA YANG SELALU MEMAKSA,",,,,,,,,,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+M178,Google Maps,2026-07-08,False,True,5,Puas,Puas,Puas,True,First time kali kesini bandara nya bersih & hanya melayani penerbangan domestik,,,,,,,,,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M179,Google Maps,2026-07-06,False,True,4,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M180,Google Maps,2026-07-04,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M181,Google Maps,2026-07-04,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M182,Google Maps,2026-07-03,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M183,Google Maps,2026-07-02,False,True,5,Puas,Puas,Puas,True,"Alhamdulillah lancar dan selamat sampai Bandara,bagus dan bersih",,,,,,,,,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M184,Google Maps,2026-07-02,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M185,Google Maps,2026-07-01,False,True,4,Puas,Puas,Puas,True,"Bandara penuh kenangan sepanjang tahun 2023-2024 ketika akan on-site (back to work) maupun akan field break (cuti). Foto di ambil 18 April 2023 Pukul 05:41WITA ketika akan field break, dengan rute penerbangan Kendari-Surabaya.",,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M186,Google Maps,2026-07-01,False,True,5,Puas,Puas,Puas,True,Tempatnya bersih dan nyaman dan pelayanannya ramah,,,,,,,,,,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0
+M187,Google Maps,2026-06-28,False,True,4,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M188,Google Maps,2026-06-28,False,True,5,Puas,Puas,Puas,True,Tepat waktu🫰,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+M189,Google Maps,2026-06-27,False,True,3,Netral,,Belum Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M190,Google Maps,2026-06-26,False,True,5,Puas,Puas,Puas,True,Bagus,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M191,Google Maps,2026-06-22,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M192,Google Maps,2026-06-20,False,True,1,Tidak Puas,Tidak Puas,Belum Puas,True,Mobil utk Operasional sudah Disewa perusahaan 2 minggu sebelum kegiatan d Kendari. Pas mobil jemput di Bandara di cegat Taxi bandara Dipaksa Harus naik Taxi keluar bandara dgn Biaya 50rb / orang.,,,,,,,,,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+M193,Google Maps,2026-06-18,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M194,Google Maps,2026-06-14,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M195,Google Maps,2026-06-14,False,True,5,Puas,Puas,Puas,True,Bandara nya keren,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M196,Google Maps,2026-06-14,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M197,Google Maps,2026-06-14,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M198,Google Maps,2026-06-13,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M199,Google Maps,2026-06-12,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M200,Google Maps,2026-06-12,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M201,Google Maps,2026-06-10,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M202,Google Maps,2026-06-09,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M203,Google Maps,2026-06-08,False,True,4,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M204,Google Maps,2026-06-08,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M205,Google Maps,2026-06-08,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M206,Google Maps,2026-06-05,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M207,Google Maps,2026-06-05,False,True,5,Puas,Puas,Puas,True,Bandara kebanggan masyarakat sultra,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M208,Google Maps,2026-06-04,False,True,4,Puas,Puas,Puas,True,Baik,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M209,Google Maps,2026-06-03,False,True,5,Puas,Puas,Puas,True,Good,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M210,Google Maps,2026-06-03,False,True,4,Puas,Puas,Puas,True,Baik,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M211,Google Maps,2026-06-02,False,True,5,Puas,Puas,Puas,True,Bandara kebanggaan warga Sulawesi Tenggara,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M212,Google Maps,2026-06-01,False,True,4,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M213,Google Maps,2026-05-31,False,True,1,Tidak Puas,Tidak Puas,Belum Puas,True,"Mohon dibantu perbaiki lah manajemen airport, orang merokok dimana mana, di kedatangan, keberangkatan, toilet, tidak bisa dibuatkan area khusus untuk merokok? ampun. Apa guna PM/petugas bahkan security. Payah",,,,,,,,,,0,1,0,1,0,1,0,0,1,0,0,0,0,0,0
+M214,Google Maps,2026-05-28,False,True,5,Puas,Puas,Puas,True,Good View.,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M215,Google Maps,2026-05-24,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M216,Google Maps,2026-05-24,False,True,3,Netral,,Belum Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M217,Google Maps,2026-05-23,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M218,Google Maps,2026-05-22,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M219,Google Maps,2026-05-22,False,True,4,Puas,Puas,Puas,True,"Bandara di kota Kendari , Sulawesi tenggara. Toilet umum yg diluar sangat tidak terawat. Toilet dalam bandara setiap ada kedatangan pun sangat tidak terurus karena ramai dan tidak ada petugas yg standby pula .",,,,,,,,,,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0
+M220,Google Maps,2026-05-20,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M221,Google Maps,2026-05-20,False,True,5,Puas,Puas,Puas,True,"Bandara Haluleo Kendari. Penerbangan pagi jam 07.00 menuju Makassar, jam 06 di Bandara relatif sepi, ruang tunggu lantai 2 keberangkatan, ada 4 gate. Beberapa gerai coffe shop, sarapan makanan sudah ada yang buka, harga kopi mulai 25k, air mineral mulai 15k. Fasilitas Mushola, toilet, lantai cukup bersih. Akses dari Bandara ke Kota Kendari tersedia operator taxi (gojo, bosowa,rental) sesuai tarif berdasarkan area/wilayah tertentu.",,,,,,,,,,1,1,1,0,0,0,0,0,0,1,0,1,0,0,1
+M222,Google Maps,2026-05-20,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M223,Google Maps,2026-05-20,False,True,5,Puas,Puas,Puas,True,"Tidak menyangka, ternyata AU punya bandara yang lumayan bagus juga, terletak sekitar 45 menit dari Kota Kendari. Fasilitas juga sangat memadai, banyak warung makan di dalam gedung terminal dekat dengan ruang tunggu. Jadi jangan khawatir buat yang terlewat jajan atau makan di luar.",,,,,,,,,,0,0,1,0,0,0,0,0,0,0,0,1,0,0,1
+M224,Google Maps,2026-05-19,False,True,5,Puas,Puas,Puas,True,Pertama kali mendarat di bandara Sulawesi tenggara Bandara Hluoleo. pake transportasi bandara Go jo.. aplikasi baru.. bangunan bandara dah modern..,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M225,Google Maps,2026-05-18,False,True,4,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M226,Google Maps,2026-05-16,False,True,5,Puas,Puas,Puas,True,"Stay disini, tunggu penumpang",,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M227,Google Maps,2026-05-15,False,True,5,Puas,Puas,Puas,True,Bagus..pelayanan nya cepat,,,,,,,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+M228,Google Maps,2026-05-14,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M229,Google Maps,2026-05-12,False,True,5,Puas,Puas,Puas,True,Bandara semakin kesini semakin lebih baik. Parkiran luas.,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+M230,Google Maps,2026-05-11,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M231,Google Maps,2026-05-11,False,True,1,Tidak Puas,Tidak Puas,Belum Puas,True,Papan informasi minim. kursi ruang tunggu bandara seperti kursi tunggu terminal. Petugas security bandara tidak perlu teriak” terus. Cukup announce di speaker. Dia teriak” malah ga kedengeran.,,,,,,,,,,0,0,1,0,0,1,0,1,1,0,0,0,0,0,0
+M232,Google Maps,2026-05-10,False,True,4,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M233,Google Maps,2026-05-10,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M234,Google Maps,2026-05-10,False,True,5,Puas,Puas,Puas,True,Ok,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M235,Google Maps,2026-05-07,False,True,3,Netral,,Belum Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M236,Google Maps,2026-05-07,False,True,4,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M237,Google Maps,2026-05-07,False,True,5,Puas,Puas,Puas,True,Mantap,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M238,Google Maps,2026-05-04,False,True,4,Puas,Puas,Puas,True,Bandara cukup bersih,,,,,,,,,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M239,Google Maps,2026-05-03,False,True,3,Netral,,Belum Puas,True,Diperbesar dan diperbagus lagi kayak jadi bandara internasional,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M240,Google Maps,2026-05-02,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M241,Google Maps,2026-04-26,False,True,4,Puas,Puas,Puas,True,"Lumayan bersih, tertata, banyak cafe untuk pilihan ngopi dan kudapan",,,,,,,,,,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+M242,Google Maps,2026-04-25,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M243,Google Maps,2026-04-25,False,True,5,Puas,Puas,Puas,True,Bersih,,,,,,,,,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M244,Google Maps,2026-04-24,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M245,Google Maps,2026-04-23,False,True,1,Tidak Puas,Tidak Puas,Belum Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M246,Google Maps,2026-04-23,False,True,4,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M247,Google Maps,2026-04-21,False,True,3,Netral,,Belum Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M248,Google Maps,2026-04-21,False,True,5,Puas,Puas,Puas,True,"Merupakan bandara utama di provinsi Sulawesi Tenggara. Bandara ini berada di kawasan TNI angkatan Udara. Bandaranya tidak terlalu besar. Fasilitas dasar sudah ada namun dari segi estetika bandara tidak terlalu cantik dibanding bandara ibukota provinsi lain. Di sini belum tersedia tenant tenant terkenal, kebanyakan masih tenant UMKM. bandara ink sudah memakai garbarata jika ingin pesawat. pemeriksaan scan xray kemanan di bandara ini di bulan april 2026 masih metode 2 tahap (pengecekan depan pintu masuk dan pengecekan masuk ke boarding lounge). Semoga ke depannya makin lebih baik dan lebih bagus pengelolaan sehingga bisa bersaing dengan bandara besar lainnya",,,,,,,,,,0,0,0,0,1,1,0,0,0,0,0,0,0,0,1
+M249,Google Maps,2026-04-21,False,True,5,Puas,Puas,Puas,True,Bandaranya masih baru tp sudah memenuhi SOP pelayanan... hanya saja petugas maskapainya tolong dikondisikan.,,,,,,,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+M250,Google Maps,2026-04-20,False,True,5,Puas,Puas,Puas,False,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M251,Google Maps,2023-12-09,True,True,2,Tidak Puas,Tidak Puas,Belum Puas,True,"Bandara yang tidak mengutamakan kenyamanan penggunanya, ruang tunggu panas, kursi banyak yg bunyi² klo didudukin, ac ruangan ga nyala, masa setiap kali mau naik pesawat dibikin keringatan terus kita",,,,,,,,,,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0
+M252,Google Maps,2023-12-09,True,True,3,Netral,,Belum Puas,True,"Bandaranya tidak terlalu besar namun cukup menunjang aktifitas penerbangan. Aksesnya dari pusat kota tidak terlalu jauh, sekitar 30 menit. Mungkin apabila ada akses khusus seperti jalan tol bisa memperaingkat durasi perjalanannya. Banyak Taxi yang ada di sana dengan harga yang tidak bisa dibilang murah. Taxi online yang ada hanya grab saja. Untuk perbandingan harga antara Taxi online dengan konvensional cukup lumayan.
+
+Untuk fasilitas bandaranya sendiri ada garbaratanya, namun waktu saya landing cuaca agak sedikit gerimis. Penumpang sebagian disuruh jalan kaki menuju ke gedung bandaranya, tidak dijemput mobil atau sekedar disediakan payung. Kedepannya mungkin ini bisa lebih diperhatikan mengingat harga tiketnha juga tidak bisa dibilang murah.",,,,,,,,,,0,0,0,0,0,0,0,0,0,1,0,1,0,0,1
+M253,Google Maps,2025-12-09,True,True,1,Tidak Puas,Tidak Puas,Belum Puas,True,"Alhamdulillah sekarang kursi lobinya makin tidak ada, biar orang duduk melantai jadi menunggu penumpang pesawat datang lebih baik di parkiran",,,,,,,,,,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0
+M254,Google Maps,2020-12-09,True,False,3,Netral,,Belum Puas,True,"Bandaranya lumayan bersih. Berada di wilayah Konawe Selatan, Sulawesi Tenggara. Jarak dari bandara menuju kota Kendari ditempuh sekitar 15 kilometer.
+
+Kondisi bandara lumayan bersih, relatif sepi dan tenang. Angkutan umum yang beroperasi disini adalah taksi menggunakan mobil yang bisa memuat 6 orang. Pembayaran dengan sistem zona, meski begitu tetap masih bisa tawar menawar.
+
+Untuk taksi online hanya bisa mengantar penumpang dari Kendari ke bandara, tetapi dilarang mengambil penumpang dari bandara.",,,,,,,,,,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+M255,Google Maps,2025-12-09,True,True,4,Puas,Puas,Puas,True,Dulu namanya Bandara Wolterwonginsidi klu nd salah. Pas SMA berubah jdi Haluoleo. Dsini bandaranya memang nd sebesar d kota kota lain. Tp fasilitas Okay lah. Pling pnting ATM segala macam ada. Trus untuk WC yg ddlm bagus. Tp yg d luar nd tau. Parkiran alhamdulillah nd mahal mahal amat. Tp kbtulan yg jaga temanlu kadang klu sa dpt. Nd bayar. Hahahahahahaha. Mngkin d potong d gajinya. Paling sebel kalau delay. Tp alhamdulillah ruang tunggu nyaman trus banyak mi juga tawwa t4 chrgrnya,,,,,,,,,,0,1,1,0,0,0,0,0,0,0,1,1,1,1,1
+K001,Kuesioner,2026-12-09,False,True,4,Puas,Puas,Puas,False,,Perempuan,28,Wisata,4,4,4,4,4,4,,,,,,,,,,,,,,,
+K002,Kuesioner,2026-12-09,False,True,4,Puas,Puas,Puas,False,,Perempuan,16,Pribadi/Keluarga,3,3,4,4,3,3,,,,,,,,,,,,,,,
+K003,Kuesioner,2026-12-09,False,True,4,Puas,Puas,Puas,False,,Laki-Laki,27,Wisata,3,4,4,4,4,4,,,,,,,,,,,,,,,
+K004,Kuesioner,2026-12-09,False,True,4,Puas,Puas,Puas,False,,Perempuan,18,Bisnis/Dinas,4,4,4,4,4,4,,,,,,,,,,,,,,,
+K005,Kuesioner,2026-12-09,False,True,5,Puas,Puas,Puas,False,,Perempuan,18,Wisata,5,5,5,5,5,5,,,,,,,,,,,,,,,
+K006,Kuesioner,2026-12-09,False,True,4,Puas,Puas,Puas,False,,Laki-Laki,25,Pribadi/Keluarga,4,4,4,4,5,5,,,,,,,,,,,,,,,
+K007,Kuesioner,2026-12-09,False,True,4,Puas,Puas,Puas,False,,Laki-Laki,30,Pribadi/Keluarga,4,4,4,4,4,4,,,,,,,,,,,,,,,
+K008,Kuesioner,2026-12-09,False,True,3,Netral,,Belum Puas,False,,Laki-Laki,26,Bisnis/Dinas,3,3,4,3,3,3,,,,,,,,,,,,,,,
+K009,Kuesioner,2026-12-09,False,True,3,Netral,,Belum Puas,False,,Laki-Laki,24,Bisnis/Dinas,3,3,3,3,3,3,,,,,,,,,,,,,,,
+K010,Kuesioner,2026-12-09,False,True,2,Tidak Puas,Tidak Puas,Belum Puas,False,,Perempuan,19,Bisnis/Dinas,2,5,4,2,3,2,,,,,,,,,,,,,,,
+K011,Kuesioner,2026-12-09,False,True,3,Netral,,Belum Puas,False,,Perempuan,18,Pribadi/Keluarga,3,3,2,3,3,3,,,,,,,,,,,,,,,
+K012,Kuesioner,2026-12-09,False,True,4,Puas,Puas,Puas,False,,Perempuan,18,Pribadi/Keluarga,4,4,4,4,4,4,,,,,,,,,,,,,,,
+K013,Kuesioner,2026-12-09,False,True,3,Netral,,Belum Puas,False,,Laki-Laki,17,Pribadi/Keluarga,3,3,3,3,3,3,,,,,,,,,,,,,,,
+K014,Kuesioner,2026-12-09,False,True,5,Puas,Puas,Puas,False,,Perempuan,20,Pribadi/Keluarga,4,3,4,3,3,4,,,,,,,,,,,,,,,
+K015,Kuesioner,2026-12-09,False,True,5,Puas,Puas,Puas,False,,Laki-Laki,19,Bisnis/Dinas,4,4,5,5,5,5,,,,,,,,,,,,,,,
+K016,Kuesioner,2026-12-09,False,True,3,Netral,,Belum Puas,False,,Perempuan,19,Pribadi/Keluarga,3,4,4,3,3,3,,,,,,,,,,,,,,,
+K017,Kuesioner,2026-12-09,False,True,5,Puas,Puas,Puas,False,,Laki-Laki,19,Wisata,5,5,5,5,5,5,,,,,,,,,,,,,,,
+K018,Kuesioner,2026-12-09,False,True,4,Puas,Puas,Puas,False,,Laki-Laki,19,Pribadi/Keluarga,3,4,4,4,4,4,,,,,,,,,,,,,,,
+K019,Kuesioner,2026-12-09,False,True,4,Puas,Puas,Puas,False,,Laki-Laki,19,Pribadi/Keluarga,3,4,4,4,4,4,,,,,,,,,,,,,,,
+K020,Kuesioner,2026-12-09,False,True,4,Puas,Puas,Puas,False,,Perempuan,20,Pribadi/Keluarga,5,4,4,5,3,3,,,,,,,,,,,,,,,
+K021,Kuesioner,2026-12-09,False,True,4,Puas,Puas,Puas,False,,Laki-Laki,20,Pribadi/Keluarga,4,4,4,4,4,4,,,,,,,,,,,,,,,
+K022,Kuesioner,2026-12-09,False,True,5,Puas,Puas,Puas,False,,Laki-Laki,24,Pribadi/Keluarga,5,4,4,4,4,5,,,,,,,,,,,,,,,
+K023,Kuesioner,2026-12-09,False,True,4,Puas,Puas,Puas,False,,Perempuan,19,Pribadi/Keluarga,3,3,3,3,3,3,,,,,,,,,,,,,,,
+K024,Kuesioner,2026-12-09,False,True,4,Puas,Puas,Puas,False,,Perempuan,20,Pribadi/Keluarga,3,3,4,4,4,4,,,,,,,,,,,,,,,
+K025,Kuesioner,2026-12-09,False,True,4,Puas,Puas,Puas,False,,Laki-Laki,20,Pribadi/Keluarga,3,3,2,4,3,3,,,,,,,,,,,,,,,
+K026,Kuesioner,2026-12-09,False,True,4,Puas,Puas,Puas,False,,Perempuan,18,Wisata,3,4,4,3,3,3,,,,,,,,,,,,,,,
+K027,Kuesioner,2026-12-09,False,True,5,Puas,Puas,Puas,False,,Perempuan,21,Pribadi/Keluarga,4,4,3,4,3,3,,,,,,,,,,,,,,,
+K028,Kuesioner,2026-12-09,False,True,4,Puas,Puas,Puas,False,,Laki-Laki,22,Pribadi/Keluarga,4,4,3,3,3,3,,,,,,,,,,,,,,,
+K029,Kuesioner,2026-12-09,False,True,4,Puas,Puas,Puas,False,,Perempuan,22,Pribadi/Keluarga,4,4,4,4,3,4,,,,,,,,,,,,,,,
+K030,Kuesioner,2026-12-09,False,True,4,Puas,Puas,Puas,False,,Perempuan,19,Pribadi/Keluarga,3,4,4,4,3,3,,,,,,,,,,,,,,,
+K031,Kuesioner,2026-12-09,False,True,3,Netral,,Belum Puas,False,,Perempuan,20,Pribadi/Keluarga,3,3,3,3,3,3,,,,,,,,,,,,,,,
+K032,Kuesioner,2026-12-09,False,True,3,Netral,,Belum Puas,False,,Perempuan,19,Pribadi/Keluarga,3,3,3,3,3,3,,,,,,,,,,,,,,,
+K033,Kuesioner,2026-12-09,False,True,3,Netral,,Belum Puas,False,,Perempuan,18,Pribadi/Keluarga,3,2,2,3,3,3,,,,,,,,,,,,,,,
+K034,Kuesioner,2026-12-09,False,True,4,Puas,Puas,Puas,False,,Perempuan,19,Wisata,4,4,5,4,4,4,,,,,,,,,,,,,,,
+K035,Kuesioner,2026-12-09,False,True,3,Netral,,Belum Puas,False,,Perempuan,19,Pribadi/Keluarga,3,2,2,3,4,3,,,,,,,,,,,,,,,
+K036,Kuesioner,2026-12-10,False,True,4,Puas,Puas,Puas,False,,Perempuan,19,Bisnis/Dinas,5,4,4,4,4,5,,,,,,,,,,,,,,,
+K037,Kuesioner,2026-12-10,False,True,5,Puas,Puas,Puas,False,,Perempuan,19,Wisata,5,5,5,5,5,5,,,,,,,,,,,,,,,
+K038,Kuesioner,2026-12-10,False,True,4,Puas,Puas,Puas,False,,Laki-Laki,21,Wisata,4,4,4,4,4,4,,,,,,,,,,,,,,,
+K039,Kuesioner,2026-12-10,False,True,4,Puas,Puas,Puas,False,,Perempuan,19,Bisnis/Dinas,4,3,3,4,4,4,,,,,,,,,,,,,,,
+K040,Kuesioner,2026-12-10,False,True,4,Puas,Puas,Puas,False,,Laki-Laki,19,Wisata,4,3,3,3,3,4,,,,,,,,,,,,,,,
+K041,Kuesioner,2026-12-10,False,True,3,Netral,,Belum Puas,False,,Laki-Laki,,Wisata,4,3,3,3,3,3,,,,,,,,,,,,,,,
+K042,Kuesioner,2026-12-10,False,True,4,Puas,Puas,Puas,False,,Perempuan,18,Pribadi/Keluarga,4,3,4,3,4,4,,,,,,,,,,,,,,,
+K043,Kuesioner,2026-12-10,False,True,4,Puas,Puas,Puas,False,,Perempuan,19,Pribadi/Keluarga,4,3,4,4,3,3,,,,,,,,,,,,,,,
+K044,Kuesioner,2026-12-10,False,True,4,Puas,Puas,Puas,False,,Laki-Laki,19,Wisata,3,4,4,5,3,3,,,,,,,,,,,,,,,
+K045,Kuesioner,2026-12-10,False,True,5,Puas,Puas,Puas,False,,Perempuan,20,Wisata,4,4,3,4,5,5,,,,,,,,,,,,,,,
+K046,Kuesioner,2026-12-10,False,True,5,Puas,Puas,Puas,False,,Perempuan,20,Wisata,4,5,4,5,5,5,,,,,,,,,,,,,,,
+K047,Kuesioner,2026-12-10,False,True,4,Puas,Puas,Puas,False,,Perempuan,20,Wisata,5,5,5,5,5,4,,,,,,,,,,,,,,,
+K048,Kuesioner,2026-12-10,False,True,4,Puas,Puas,Puas,False,,Laki-Laki,17,Pribadi/Keluarga,5,3,3,3,2,4,,,,,,,,,,,,,,,
+K049,Kuesioner,2026-12-10,False,True,4,Puas,Puas,Puas,False,,Perempuan,16,Wisata,4,4,4,4,2,3,,,,,,,,,,,,,,,
+K050,Kuesioner,2026-12-10,False,True,5,Puas,Puas,Puas,False,,Laki-Laki,50,Wisata,5,4,5,5,5,5,,,,,,,,,,,,,,,
+K051,Kuesioner,2026-12-10,False,True,4,Puas,Puas,Puas,False,,Perempuan,20,Pribadi/Keluarga,4,4,4,4,3,3,,,,,,,,,,,,,,,
+K052,Kuesioner,2026-12-10,False,True,4,Puas,Puas,Puas,False,,Perempuan,18,Bisnis/Dinas,3,3,4,4,5,3,,,,,,,,,,,,,,,
+K053,Kuesioner,2026-12-10,False,True,4,Puas,Puas,Puas,False,,Perempuan,27,Wisata,4,3,4,4,4,4,,,,,,,,,,,,,,,
+K054,Kuesioner,2026-12-10,False,True,4,Puas,Puas,Puas,False,,Perempuan,19,Pribadi/Keluarga,4,4,4,4,5,4,,,,,,,,,,,,,,,
+K055,Kuesioner,2026-12-10,False,True,4,Puas,Puas,Puas,False,,Perempuan,20,Pribadi/Keluarga,4,4,4,4,4,4,,,,,,,,,,,,,,,
+K056,Kuesioner,2026-12-10,False,True,3,Netral,,Belum Puas,False,,Perempuan,19,Wisata,3,3,3,3,3,3,,,,,,,,,,,,,,,
+K057,Kuesioner,2026-12-10,False,True,4,Puas,Puas,Puas,False,,Perempuan,19,Pribadi/Keluarga,4,5,4,4,5,4,,,,,,,,,,,,,,,
+K058,Kuesioner,2026-12-10,False,True,4,Puas,Puas,Puas,False,,Perempuan,15,Pribadi/Keluarga,3,3,5,5,4,5,,,,,,,,,,,,,,,
+K059,Kuesioner,2026-12-10,False,True,4,Puas,Puas,Puas,False,,Perempuan,19,Pribadi/Keluarga,4,3,3,4,3,3,,,,,,,,,,,,,,,
+K060,Kuesioner,2026-12-10,False,True,3,Netral,,Belum Puas,False,,Perempuan,21,Pribadi/Keluarga,4,4,4,3,4,3,,,,,,,,,,,,,,,
+K061,Kuesioner,2026-12-10,False,True,4,Puas,Puas,Puas,False,,Perempuan,29,Wisata,4,4,4,4,4,4,,,,,,,,,,,,,,,
